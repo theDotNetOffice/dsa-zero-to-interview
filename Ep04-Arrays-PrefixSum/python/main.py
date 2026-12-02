@@ -1,5 +1,5 @@
 """
-DSA: Zero to Interview - Part 1: Big-O & Arrays
+DSA: Zero to Interview - Ep 4: Arrays - Prefix Sum
 The DotNet Office  |  https://www.youtube.com/@TheDotNetOffice
 
 Run:  python main.py
@@ -80,7 +80,7 @@ def check(name, got, expected):
 
 
 if __name__ == "__main__":
-    print("DSA Part 1: Big-O & Arrays\n")
+    print("DSA Ep 4: Arrays - Prefix Sum\n")
     check("Running sum", running_sum([1, 2, 3, 4]), [1, 3, 6, 10])
     na = NumArray([-2, 0, 3, -5, 2, -1])
     check("Range sum (0, 2)", na.sum_range(0, 2), 1)

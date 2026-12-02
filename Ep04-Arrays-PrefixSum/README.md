@@ -1,6 +1,6 @@
-# Part 1: Big-O & Arrays
+# Ep 4: Arrays — Prefix Sum (+ a two-pointer preview)
 
-Video: *DSA Part 1: Big-O & Arrays in C# Explained Simply* — [The DotNet Office on YouTube](https://www.youtube.com/@TheDotNetOffice)
+Video: *DSA Ep 4: Arrays — Prefix Sum in C#* — [The DotNet Office on YouTube](https://www.youtube.com/@TheDotNetOffice)
 
 The same answer can be 100× slower or faster depending on the algorithm. This episode shows why, using arrays and prefix sums.
 
@@ -44,4 +44,4 @@ The Python demo uses fewer numbers (20,000 numbers, 2,000 queries) than C# and J
 - [Range Sum Query – Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
 - [Move Zeroes](https://leetcode.com/problems/move-zeroes/)
 
-**Next episode:** Part 2 — Linked List I.
+**Next episode:** Ep 5 — Arrays: Two Pointers.

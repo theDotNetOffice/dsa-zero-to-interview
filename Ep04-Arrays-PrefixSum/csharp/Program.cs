@@ -1,4 +1,4 @@
-// DSA: Zero to Interview - Part 1: Big-O & Arrays
+// DSA: Zero to Interview - Ep 4: Arrays - Prefix Sum
 // The DotNet Office  |  https://www.youtube.com/@TheDotNetOffice
 //
 // Run:  dotnet run   (needs the free .NET 8 SDK or newer)
@@ -110,7 +110,7 @@ public static class Program
 
     public static void Main()
     {
-        Console.WriteLine("DSA Part 1: Big-O & Arrays\n");
+        Console.WriteLine("DSA Ep 4: Arrays - Prefix Sum\n");
         Check("Running sum", Show(RunningSum(new[] { 1, 2, 3, 4 })), "[1, 3, 6, 10]");
         var na = new NumArray(new[] { -2, 0, 3, -5, 2, -1 });
         Check("Range sum (0, 2)", na.SumRange(0, 2).ToString(), "1");

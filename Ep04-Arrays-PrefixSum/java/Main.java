@@ -1,5 +1,5 @@
 /*
- * DSA: Zero to Interview - Part 1: Big-O & Arrays
+ * DSA: Zero to Interview - Ep 4: Arrays - Prefix Sum
  * The DotNet Office  |  https://www.youtube.com/@TheDotNetOffice
  *
  * Run:  javac Main.java && java Main
@@ -98,7 +98,7 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        System.out.println("DSA Part 1: Big-O & Arrays\n");
+        System.out.println("DSA Ep 4: Arrays - Prefix Sum\n");
         check("Running sum", Arrays.toString(runningSum(new int[]{1, 2, 3, 4})), "[1, 3, 6, 10]");
         NumArray na = new NumArray(new int[]{-2, 0, 3, -5, 2, -1});
         check("Range sum (0, 2)", String.valueOf(na.sumRange(0, 2)), "1");
