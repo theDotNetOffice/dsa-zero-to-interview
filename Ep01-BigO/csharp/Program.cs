@@ -89,14 +89,14 @@ class Program
 
     static void Main()
     {
-        int[] small = { 7, 3, 9, 4, 6 };
+        int[] small = { 7, 9, 3, 4, 6 };
 
         steps = 0;
         Console.WriteLine($"GetFirst  = {GetFirst(small)}   steps = {steps}   -> O(1)");
         steps = 0;
         Console.WriteLine($"FindMax   = {FindMax(small)}   steps = {steps}   -> O(n)");
         steps = 0;
-        Console.WriteLine($"Duplicate = {HasDuplicateSlow(new[] { 7, 3, 9, 4 })}   steps = {steps}  -> O(n^2)");
+        Console.WriteLine($"Duplicate = {HasDuplicateSlow(new[] { 7, 9, 3, 4 })}   steps = {steps}  -> O(n^2)");
         Console.WriteLine($"Guess 63 in 1..100 took {GuessNumber(63, 1, 100)} guesses   -> O(log n)");
 
         int n = 100_000;

@@ -70,14 +70,14 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        int[] small = {7, 3, 9, 4, 6};
+        int[] small = {7, 9, 3, 4, 6};
 
         steps = 0;
         System.out.println("GetFirst  = " + getFirst(small) + "   steps = " + steps + "   -> O(1)");
         steps = 0;
         System.out.println("FindMax   = " + findMax(small) + "   steps = " + steps + "   -> O(n)");
         steps = 0;
-        System.out.println("Duplicate = " + hasDuplicateSlow(new int[]{7, 3, 9, 4}) + "   steps = " + steps + "  -> O(n^2)");
+        System.out.println("Duplicate = " + hasDuplicateSlow(new int[]{7, 9, 3, 4}) + "   steps = " + steps + "  -> O(n^2)");
         System.out.println("Guess 63 in 1..100 took " + guessNumber(63, 1, 100) + " guesses   -> O(log n)");
 
         int n = 100_000;

@@ -68,14 +68,14 @@ def has_duplicate_fast(nums):
 
 
 if __name__ == "__main__":
-    small = [7, 3, 9, 4, 6]
+    small = [7, 9, 3, 4, 6]
 
     steps = 0
     print(f"get_first  = {get_first(small)}   steps = {steps}   -> O(1)")
     steps = 0
     print(f"find_max   = {find_max(small)}   steps = {steps}   -> O(n)")
     steps = 0
-    print(f"duplicate  = {has_duplicate_slow([7, 3, 9, 4])}   steps = {steps}  -> O(n^2)")
+    print(f"duplicate  = {has_duplicate_slow([7, 9, 3, 4])}   steps = {steps}  -> O(n^2)")
     print(f"guess 63 in 1..100 took {guess_number(63, 1, 100)} guesses   -> O(log n)")
 
     # Python loops are slower than C#/Java, so we use fewer numbers here.
