@@ -10,6 +10,7 @@ Explained in **C#** on YouTube, with code in **C#, Python and Java** here. Basic
 | Ep | Topic | Code |
 |----|-------|------|
 | 1 | What is DSA + Big-O time complexity | [Ep01-BigO](Ep01-BigO) |
+| 2 | Space complexity + best, average, worst case | [Ep02-SpaceComplexity](Ep02-SpaceComplexity) |
 | 4 | Arrays: prefix sum | [Ep04-Arrays-PrefixSum](Ep04-Arrays-PrefixSum) |
 
 ## Full syllabus (76 episodes)
