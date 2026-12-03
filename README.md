@@ -12,6 +12,7 @@ Explained in **C#** on YouTube, with code in **C#, Python and Java** here. Basic
 | 1 | What is DSA + Big-O time complexity | [Ep01-BigO](Ep01-BigO) |
 | 2 | Space complexity + best, average, worst case | [Ep02-SpaceComplexity](Ep02-SpaceComplexity) |
 | 3 | Arrays basics + prefix sum | [Ep03-Arrays-PrefixSum](Ep03-Arrays-PrefixSum) |
+| 4 | Two pointers (Part 1: the technique · Part 2: Container With Most Water) | [Ep04-Arrays-TwoPointers](Ep04-Arrays-TwoPointers) |
 
 ## Full syllabus (75 episodes)
 
