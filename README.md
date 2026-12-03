@@ -13,6 +13,9 @@ Explained in **C#** on YouTube, with code in **C#, Python and Java** here. Basic
 | 2 | Space complexity + best, average, worst case | [Ep02-SpaceComplexity](Ep02-SpaceComplexity) |
 | 3 | Arrays basics + prefix sum | [Ep03-Arrays-PrefixSum](Ep03-Arrays-PrefixSum) |
 | 4 | Two pointers (Part 1: the technique · Part 2: Container With Most Water) | [Ep04-Arrays-TwoPointers](Ep04-Arrays-TwoPointers) |
+| 5 | Strings: basics to interview problems | [Ep05-Strings](Ep05-Strings) |
+| 6 | Recursion: basics to problem solving | [Ep06-Recursion](Ep06-Recursion) |
+| 7 | Recursion internals: call stack, stack memory, recursion tree | [Ep07-Recursion-CallStack](Ep07-Recursion-CallStack) |
 
 ## Full syllabus (75 episodes)
 
