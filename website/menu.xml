@@ -1,0 +1,28 @@
+<b:widget-settings>
+            <b:widget-setting name='shownum'>12</b:widget-setting>
+            <b:widget-setting name='sorting'>NONE</b:widget-setting>
+            <b:widget-setting name='text-0'>Courses</b:widget-setting>
+            <b:widget-setting name='link-0'>https://www.dotnetoffice.com/p/learning-paths.html</b:widget-setting>
+            <b:widget-setting name='text-1'>_SOLID Principles</b:widget-setting>
+            <b:widget-setting name='link-1'>https://www.dotnetoffice.com/2018/10/solid-design-principles-introduction.html</b:widget-setting>
+            <b:widget-setting name='text-2'>_Design Patterns</b:widget-setting>
+            <b:widget-setting name='link-2'>https://www.dotnetoffice.com/2017/06/design-pattern-tutorial-list.html</b:widget-setting>
+            <b:widget-setting name='text-3'>_System Design</b:widget-setting>
+            <b:widget-setting name='link-3'>https://www.dotnetoffice.com/p/system-design.html</b:widget-setting>
+            <b:widget-setting name='text-4'>_SQL Server</b:widget-setting>
+            <b:widget-setting name='link-4'>https://www.dotnetoffice.com/search/label/SQL%20Server%20Tutorials</b:widget-setting>
+            <b:widget-setting name='text-5'>_ASP.NET Core</b:widget-setting>
+            <b:widget-setting name='link-5'>https://www.dotnetoffice.com/search/label/DotNet%2FdotnetCore</b:widget-setting>
+            <b:widget-setting name='text-6'>_Angular</b:widget-setting>
+            <b:widget-setting name='link-6'>https://www.dotnetoffice.com/search/label/Angular</b:widget-setting>
+            <b:widget-setting name='text-7'>_All courses</b:widget-setting>
+            <b:widget-setting name='link-7'>https://www.dotnetoffice.com/p/learning-paths.html</b:widget-setting>
+            <b:widget-setting name='text-8'>Practice</b:widget-setting>
+            <b:widget-setting name='link-8'>https://www.dotnetoffice.com/p/interview-preparation.html</b:widget-setting>
+            <b:widget-setting name='text-9'>_Mock Interview Room</b:widget-setting>
+            <b:widget-setting name='link-9'>https://www.dotnetoffice.com/2026/12/design-patterns-solid-mock-interview.html</b:widget-setting>
+            <b:widget-setting name='text-10'>_MCQ Tests</b:widget-setting>
+            <b:widget-setting name='link-10'>https://www.dotnetoffice.com/p/practice.html</b:widget-setting>
+            <b:widget-setting name='text-11'>_Interview Questions</b:widget-setting>
+            <b:widget-setting name='link-11'>https://www.dotnetoffice.com/p/interview-preparation.html</b:widget-setting>
+          </b:widget-settings>
