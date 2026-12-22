@@ -212,3 +212,11 @@ html[data-theme=dark] .dno-viz .pt path,html[data-theme=dark] .dno-viz .pt text{
 .dno-ex span{color:var(--dno-muted);font-weight:600;font-size:14px;padding-top:2px}
 .dno-ex samp{font:600 15px/1.5 var(--dno-font-mono);color:var(--dno-heading);overflow-wrap:anywhere}
 .dno-ex em{font-style:normal}
+
+.dno-rt{margin:0 0 1.6em;border:1px solid var(--dno-border);border-radius:12px;overflow:hidden;background:var(--dno-surface)}
+.dno-code+.dno-rt{margin-top:-1.1em}.dno-rt+.dno-rt{margin-top:-.7em}
+.dno-rt>b{display:block;padding:8px 14px;font:600 13px var(--dno-font);color:var(--dno-success);border-bottom:1px solid var(--dno-border)}
+.dno-rt>div{overflow-x:auto}.dno-prose .dno-rt table{margin:0;display:table;width:auto;min-width:min(100%,340px);font:14px/1.45 var(--dno-font-mono)}
+.dno-prose .dno-rt th,.dno-prose .dno-rt td{padding:7px 14px;border:0;border-bottom:1px solid var(--dno-border);white-space:nowrap}
+.dno-prose .dno-rt tr:last-child td{border-bottom:0}.dno-rt .n{text-align:right!important}
+.dno-rt i{color:var(--dno-muted)}.dno-prose .dno-rt>p{margin:0!important;padding:8px 14px;font-size:14px;color:var(--dno-muted)}

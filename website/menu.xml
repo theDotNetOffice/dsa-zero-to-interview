@@ -12,7 +12,7 @@
             <b:widget-setting name='text-4'>_System Design</b:widget-setting>
             <b:widget-setting name='link-4'>https://www.dotnetoffice.com/p/system-design.html</b:widget-setting>
             <b:widget-setting name='text-5'>_SQL Server</b:widget-setting>
-            <b:widget-setting name='link-5'>https://www.dotnetoffice.com/search/label/SQL%20Server%20Tutorials</b:widget-setting>
+            <b:widget-setting name='link-5'>https://www.dotnetoffice.com/2026/12/sql-server-tutorial-zero-to-interview.html</b:widget-setting>
             <b:widget-setting name='text-6'>_ASP.NET Core</b:widget-setting>
             <b:widget-setting name='link-6'>https://www.dotnetoffice.com/search/label/DotNet%2FdotnetCore</b:widget-setting>
             <b:widget-setting name='text-7'>_Angular</b:widget-setting>
