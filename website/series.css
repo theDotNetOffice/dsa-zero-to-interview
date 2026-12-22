@@ -220,3 +220,4 @@ html[data-theme=dark] .dno-viz .pt path,html[data-theme=dark] .dno-viz .pt text{
 .dno-prose .dno-rt th,.dno-prose .dno-rt td{padding:7px 14px;border:0;border-bottom:1px solid var(--dno-border);white-space:nowrap}
 .dno-prose .dno-rt tr:last-child td{border-bottom:0}.dno-rt .n{text-align:right!important}
 .dno-rt i{color:var(--dno-muted)}.dno-prose .dno-rt>p{margin:0!important;padding:8px 14px;font-size:14px;color:var(--dno-muted)}
+.is-series .dno-pathblock{display:none}
