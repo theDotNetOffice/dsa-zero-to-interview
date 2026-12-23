@@ -189,17 +189,20 @@
   }
 
   /* One language choice for the whole site, remembered on this device */
-  var NAMES = { csharp: 'C#', java: 'Java', c: 'C', cpp: 'C++', python: 'Python' };
-  function pick(l) { all('.dno-lt.js').forEach(function (t) { var has = t.querySelector('.dno-code[data-l="' + l + '"]'); var use = has ? l : 'csharp'; all('.dno-code', t).forEach(function (c) { c.hidden = c.dataset.l !== use; }); all('[role=tab]', t).forEach(function (b) { var on = b.dataset.l === use; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; }); }); }
+  var NAMES = { csharp: 'C#', java: 'Java', c: 'C', cpp: 'C++', python: 'Python', tsql: 'SQL Server', mysql: 'MySQL', oracle: 'Oracle' };
+  /* two separate choices: the code language, and the database (SQL lessons) */
+  function grp(t) { return t.querySelector('pre[data-l="tsql"]') ? 'db' : 'lang'; }
+  function pick(l, g) { all('.dno-lt.js').forEach(function (t) { if (grp(t) !== g) return; var cs = all('.dno-code', t); var has = t.querySelector('.dno-code[data-l="' + l + '"]'); var use = has ? l : cs[0].dataset.l; cs.forEach(function (c) { c.hidden = c.dataset.l !== use; }); all('[role=tab]', t).forEach(function (b) { var on = b.dataset.l === use; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; }); }); }
   function tabs(t) {
     if (t.classList.contains('js')) return;
     var codes = all('.dno-code', t); if (codes.length < 2) return; t.classList.add('js');
-    var bar = D.createElement('div'); bar.className = 'dno-lt__bar'; bar.setAttribute('role', 'tablist'); bar.setAttribute('aria-label', 'Code language');
-    codes.forEach(function (c) { var l = c.querySelector('pre').getAttribute('data-l'); c.dataset.l = l; var b = D.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.l = l; b.textContent = NAMES[l]; bar.appendChild(b); });
+    var g = grp(t), key = g === 'db' ? 'dno-db' : 'dno-lang';
+    var bar = D.createElement('div'); bar.className = 'dno-lt__bar'; bar.setAttribute('role', 'tablist'); bar.setAttribute('aria-label', g === 'db' ? 'Database' : 'Code language');
+    codes.forEach(function (c) { var l = c.querySelector('pre').getAttribute('data-l'); c.dataset.l = l; var b = D.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.l = l; b.textContent = NAMES[l] || l; bar.appendChild(b); });
     t.insertBefore(bar, t.firstChild);
-    bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var y = t.getBoundingClientRect().top; put('dno-lang', [b.dataset.l]); pick(b.dataset.l); W.scrollBy(0, t.getBoundingClientRect().top - y); });
+    bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var y = t.getBoundingClientRect().top; put(key, [b.dataset.l]); pick(b.dataset.l, g); W.scrollBy(0, t.getBoundingClientRect().top - y); });
     bar.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; var bs = all('button', bar), n = bs[(bs.indexOf(D.activeElement) + d + bs.length) % bs.length]; n.click(); n.focus(); });
-    pick(get('dno-lang')[0] || 'csharp');
+    pick(get(key)[0] || codes[0].dataset.l, g);
   }
 
   function chart(f) { if (!('IntersectionObserver' in W)) return; f.classList.add('js'); var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { f.classList.add('in'); io.disconnect(); } }, { threshold: .2 }); io.observe(f); }
