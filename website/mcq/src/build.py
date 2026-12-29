@@ -20,7 +20,7 @@ def quiz(lang):
              "answer": idx.index(q["answer"]), "explanation": q["explanation"]}
         if q.get("code"): d["code"] = q["code"][lang]
         out.append(d)
-    s = json.dumps({"questions": out}, ensure_ascii=False)
+    s = json.dumps({"questions": out}, ensure_ascii=True)
     return s.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
 blocks = []
 for code, name in LANGS:
